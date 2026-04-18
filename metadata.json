@@ -1,0 +1,9 @@
+{
+  "name": "Para AI Dashboard",
+  "description": "A high-performance dashboard integrating Para EVM wallets with a suite of advanced Gemini AI tools including Search Grounding, Thinking Level control, and Veo video generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
